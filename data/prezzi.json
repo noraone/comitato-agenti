@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:23:30+00:00",
+ "updatedAt": "2026-12-01T09:58:33+00:00",
  "source": "Yahoo Finance (chart API), cambi BCE",
  "tickers": {
   "NVDA": {
@@ -44,13 +44,13 @@
    "currency": "EUR",
    "exchange": "MIL",
    "date": "2026-12-01",
-   "close": 5.773,
+   "close": 5.784,
    "prevClose": 5.696,
-   "changePct": 1.352,
+   "changePct": 1.545,
    "high52": 6.917,
    "low52": 4.966,
-   "fromHighPct": -16.539,
-   "ma50": 6.1468,
+   "fromHighPct": -16.38,
+   "ma50": 6.147,
    "ma200": 6.0529,
    "days": 254,
    "last5": [
@@ -72,7 +72,7 @@
     ],
     [
      "2026-12-01",
-     5.773
+     5.784
     ]
    ]
   },
@@ -192,14 +192,14 @@
    "currency": "EUR",
    "exchange": "PAR",
    "date": "2026-12-01",
-   "close": 79.62,
+   "close": 79.97,
    "prevClose": 79.14,
-   "changePct": 0.607,
+   "changePct": 1.049,
    "high52": 85.43,
    "low52": 53.38,
-   "fromHighPct": -6.801,
-   "ma50": 79.7676,
-   "ma200": 76.0502,
+   "fromHighPct": -6.391,
+   "ma50": 79.7746,
+   "ma200": 76.0519,
    "days": 256,
    "last5": [
     [
@@ -220,7 +220,7 @@
     ],
     [
      "2026-12-01",
-     79.62
+     79.97
     ]
    ]
   },
@@ -266,14 +266,14 @@
    "currency": "DKK",
    "exchange": "CPH",
    "date": "2026-12-01",
-   "close": 280.25,
+   "close": 281.45,
    "prevClose": 280.25,
-   "changePct": 0.0,
+   "changePct": 0.428,
    "high52": 401.35,
    "low52": 228.5,
-   "fromHighPct": -30.173,
-   "ma50": 263.924,
-   "ma200": 278.7618,
+   "fromHighPct": -29.874,
+   "ma50": 263.948,
+   "ma200": 278.7678,
    "days": 249,
    "last5": [
     [
@@ -294,7 +294,7 @@
     ],
     [
      "2026-12-01",
-     280.25
+     281.45
     ]
    ]
   },
@@ -303,20 +303,16 @@
    "currency": "EUR",
    "exchange": "GER",
    "date": "2026-12-01",
-   "close": 128.92,
-   "prevClose": 127.2,
-   "changePct": 1.352,
+   "close": 128.855,
+   "prevClose": 128.7,
+   "changePct": 0.12,
    "high52": 132.25,
    "low52": 107.475,
-   "fromHighPct": -2.518,
-   "ma50": 129.3194,
-   "ma200": 123.0184,
-   "days": 252,
+   "fromHighPct": -2.567,
+   "ma50": 129.3048,
+   "ma200": 123.0939,
+   "days": 253,
    "last5": [
-    [
-     "2026-11-24",
-     124.565
-    ],
     [
      "2026-11-25",
      122.24
@@ -330,8 +326,12 @@
      127.2
     ],
     [
+     "2026-11-30",
+     128.7
+    ],
+    [
      "2026-12-01",
-     128.92
+     128.855
     ]
    ]
   }
@@ -347,12 +347,12 @@
  },
  "regime": {
   "regime": "rialzo",
-  "eunlClose": 128.92,
+  "eunlClose": 128.855,
   "date": "2026-12-01",
   "high52": 132.25,
   "low52": 107.475,
-  "drawdownPct": -2.518,
-  "ma200": 123.0184,
+  "drawdownPct": -2.567,
+  "ma200": 123.0939,
   "cashRange": "2-8%"
  }
 }
