@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:50:20+00:00",
+ "updatedAt": "2026-12-10T09:46:22+00:00",
  "source": "Yahoo Finance (chart API), cambi BCE",
  "tickers": {
   "NVDA": {
@@ -44,14 +44,14 @@
    "currency": "EUR",
    "exchange": "MIL",
    "date": "2026-12-10",
-   "close": 5.718,
+   "close": 5.732,
    "prevClose": 5.803,
-   "changePct": -1.465,
+   "changePct": -1.224,
    "high52": 6.917,
    "low52": 4.966,
-   "fromHighPct": -17.334,
-   "ma50": 6.0165,
-   "ma200": 6.0509,
+   "fromHighPct": -17.132,
+   "ma50": 6.0168,
+   "ma200": 6.051,
    "days": 254,
    "last5": [
     [
@@ -72,7 +72,7 @@
     ],
     [
      "2026-12-10",
-     5.718
+     5.732
     ]
    ]
   },
@@ -229,14 +229,14 @@
    "currency": "EUR",
    "exchange": "AMS",
    "date": "2026-12-10",
-   "close": 1188.8,
+   "close": 1192.8,
    "prevClose": 1200.0,
-   "changePct": -0.933,
+   "changePct": -0.6,
    "high52": 1721.4,
    "low52": 874.0,
-   "fromHighPct": -30.94,
-   "ma50": 1372.424,
-   "ma200": 1399.716,
+   "fromHighPct": -30.708,
+   "ma50": 1372.504,
+   "ma200": 1399.736,
    "days": 256,
    "last5": [
     [
@@ -257,7 +257,7 @@
     ],
     [
      "2026-12-10",
-     1188.8
+     1192.8
     ]
    ]
   },
@@ -266,14 +266,14 @@
    "currency": "DKK",
    "exchange": "CPH",
    "date": "2026-12-10",
-   "close": 286.3,
+   "close": 289.1,
    "prevClose": 285.15,
-   "changePct": 0.403,
+   "changePct": 1.385,
    "high52": 401.35,
    "low52": 228.5,
-   "fromHighPct": -28.666,
-   "ma50": 268.575,
-   "ma200": 278.255,
+   "fromHighPct": -27.968,
+   "ma50": 268.631,
+   "ma200": 278.269,
    "days": 249,
    "last5": [
     [
@@ -294,7 +294,7 @@
     ],
     [
      "2026-12-10",
-     286.3
+     289.1
     ]
    ]
   },
